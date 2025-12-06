@@ -18,5 +18,8 @@ email.HTMLBody = f"""
 <p>Códigos K2B</p>
 """ 
 
+# anexo = "C://Users/joaop/Downloads/arquivo.xlsx" #Caminho do arquivo que será enviado em anexo.
+# email.Attachments.Add(anexo)
+
 email.Send()
 print("E-mail Enviado")
